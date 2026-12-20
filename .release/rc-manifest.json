@@ -1,0 +1,18 @@
+{
+  "version": "1.0.7",
+  "rc": 1,
+  "branch": "rc/1.0.7-rc.1",
+  "baseMaster": "4eefd9f1ff01d93d997be71672dc5d72e0cf9f15",
+  "baseTag": "v1.0.4",
+  "tasks": [
+    14
+  ],
+  "taskRepository": "ControleOnline/ui-legacy",
+  "frozen": true,
+  "repositories": {
+    "ControleOnline/ui-legacy": "3fca7e98cdece3a3e4cd734e7d3b2b1d9c307b90"
+  },
+  "sources": {
+    "task-14": "57624bb5280b67f5a3760e4fc484b1afca5bdffb"
+  }
+}
